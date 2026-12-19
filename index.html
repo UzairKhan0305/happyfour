@@ -1,0 +1,2086 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 4 Months — Uzair &amp; Dwi Putri</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond, Great Vibes, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0e0711',
+            plum: '#1a0c1e',
+            wine: '#240e1f',
+            champagne: '#f4d8a8',
+            goldMuted: '#d4a373',
+            blush: '#e8a0b0',
+            roseSoft: '#f7cad0',
+          },
+          fontFamily: {
+            script: ['"Great Vibes"', 'cursive'],
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-deep: #0e0711;
+      --bg-plum: #1a0c1e;
+      --champagne: #f4d8a8;
+      --blush: #e8a0b0;
+      --rose-soft: #f7cad0;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at 18% 12%, #2b1124 0%, #1a0c1e 42%, #0e0711 100%);
+      color: #fdf6f0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Ambient Glowing Backdrop */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(620px circle at 15% 20%, rgba(244, 216, 168, 0.08), transparent 60%),
+        radial-gradient(720px circle at 85% 32%, rgba(232, 160, 176, 0.09), transparent 65%),
+        radial-gradient(760px circle at 50% 88%, rgba(212, 163, 115, 0.06), transparent 65%);
+      transition: opacity 0.6s ease;
+    }
+
+    /* Full-Viewport Canvas for Stardust & Drifting Rose Petals */
+    #romanceCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+      transition: opacity 0.6s ease;
+    }
+
+    /* Top Scroll Progress Bar */
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      z-index: 100;
+      background: linear-gradient(90deg, #d4a373, #e8a0b0, #f4d8a8, #f7cad0);
+      box-shadow: 0 0 12px rgba(244, 216, 168, 0.75);
+      transition: width 0.1s ease-out, opacity 0.5s ease;
+    }
+
+    /* Glassmorphism Surface */
+    .glass-card {
+      background: linear-gradient(135deg, rgba(255, 240, 246, 0.07) 0%, rgba(26, 12, 30, 0.55) 100%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(244, 216, 168, 0.22);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+
+    .glass-pill {
+      background: rgba(244, 216, 168, 0.08);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(244, 216, 168, 0.28);
+    }
+
+    /* Shimmering Champagne-Rose Text */
+    .gold-shimmer {
+      background: linear-gradient(120deg, #f4d8a8 0%, #fff4e0 34%, #e8a0b0 66%, #f4d8a8 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shimmerText 6.5s linear infinite;
+    }
+
+    @keyframes shimmerText {
+      to { background-position: 220% center; }
+    }
+
+    /* Hero Aurora Glow */
+    .hero-aurora {
+      position: absolute;
+      inset: -44px -20px;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 62% 46% at 50% 44%, rgba(244, 216, 168, 0.20), transparent 65%),
+        radial-gradient(ellipse 52% 42% at 28% 58%, rgba(232, 160, 176, 0.22), transparent 65%),
+        radial-gradient(ellipse 46% 38% at 72% 54%, rgba(247, 202, 208, 0.16), transparent 65%);
+      filter: blur(38px);
+      animation: auroraBreath 8s ease-in-out infinite alternate;
+    }
+
+    @keyframes auroraBreath {
+      0% { transform: scale(0.95) translateY(0); opacity: 0.65; }
+      50% { transform: scale(1.06) translateY(-10px); opacity: 0.95; }
+      100% { transform: scale(1.0) translateY(6px); opacity: 0.72; }
+    }
+
+    /* Splash Envelope Entrance */
+    #splashScreen {
+      position: fixed;
+      inset: 0;
+      z-index: 95;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at center, #2d1124 0%, #160a18 55%, #09040c 100%);
+      transition: opacity 1s cubic-bezier(0.77, 0, 0.175, 1), transform 1s cubic-bezier(0.77, 0, 0.175, 1), visibility 1s;
+    }
+
+    #splashScreen.opened {
+      opacity: 0;
+      transform: scale(1.07);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-card {
+      cursor: pointer;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease;
+    }
+
+    .envelope-card:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 30px 80px rgba(244, 216, 168, 0.16), 0 0 42px rgba(232, 160, 176, 0.22);
+    }
+
+    .wax-seal-pulse {
+      animation: sealGlow 2.8s ease-in-out infinite;
+    }
+
+    @keyframes sealGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(244, 216, 168, 0.45), 0 12px 26px rgba(0, 0, 0, 0.55); }
+      50% { box-shadow: 0 0 0 16px rgba(244, 216, 168, 0), 0 12px 32px rgba(232, 160, 176, 0.5); }
+    }
+
+    /* Heartbeat Icon */
+    .heartbeat {
+      display: inline-block;
+      animation: heartBeat 1.8s ease-in-out infinite;
+    }
+
+    @keyframes heartBeat {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(1.22); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.16); }
+      70% { transform: scale(1); }
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Ken Burns Memory Film Player */
+    .reel-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 1.4s ease-in-out;
+      overflow: hidden;
+    }
+
+    .reel-slide.active {
+      opacity: 1;
+      z-index: 2;
+    }
+
+    .reel-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      will-change: transform;
+    }
+
+    .reel-slide.active img {
+      animation: kenBurnsZoom 7.5s ease-out forwards;
+    }
+
+    @keyframes kenBurnsZoom {
+      0% { transform: scale(1.0) translate(0, 0); }
+      100% { transform: scale(1.11) translate(-1.4%, -1.4%); }
+    }
+
+    .light-leak {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at 14% 20%, rgba(244, 216, 168, 0.22), transparent 55%),
+        radial-gradient(ellipse at 86% 80%, rgba(232, 160, 176, 0.20), transparent 55%);
+      mix-blend-mode: screen;
+      animation: leakShift 9s ease-in-out infinite alternate;
+    }
+
+    @keyframes leakShift {
+      from { opacity: 0.4; transform: scale(1); }
+      to { opacity: 0.8; transform: scale(1.07); }
+    }
+
+    /* 3D Tilt Cards with Shimmer Sheen */
+    .tilt-card {
+      position: relative;
+      overflow: hidden;
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease, border-color 0.4s ease;
+    }
+
+    .tilt-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      z-index: 5;
+      transition: opacity 0.35s ease;
+      background: radial-gradient(
+        340px circle at var(--sheen-x, 50%) var(--sheen-y, 50%),
+        rgba(255, 244, 224, 0.22),
+        rgba(232, 160, 176, 0.08) 42%,
+        transparent 72%
+      );
+    }
+
+    .tilt-card:hover .tilt-sheen,
+    .tilt-card.touch-active .tilt-sheen {
+      opacity: 1;
+    }
+
+    .memory-card:hover {
+      border-color: rgba(244, 216, 168, 0.6);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.58), 0 0 26px rgba(244, 216, 168, 0.2);
+      z-index: 10;
+    }
+
+    .memory-card img {
+      object-fit: cover;
+      object-position: center 20%;
+      transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .memory-card:hover img {
+      transform: scale(1.06);
+    }
+
+    /* Interactive "Open When..." Accordion Cards */
+    .open-when-card {
+      cursor: pointer;
+      transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.35s ease;
+    }
+
+    .open-when-card:hover {
+      border-color: rgba(244, 216, 168, 0.5);
+      transform: translateY(-2px);
+    }
+
+    .open-when-body {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .open-when-card.open .open-when-body {
+      grid-template-rows: 1fr;
+    }
+
+    .open-when-inner {
+      overflow: hidden;
+    }
+
+    .open-when-chevron {
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .open-when-card.open .open-when-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Typewriter Cursor */
+    .typing-cursor::after {
+      content: '|';
+      color: #f4d8a8;
+      animation: blinkCursor 0.9s step-end infinite;
+      margin-left: 2px;
+    }
+
+    @keyframes blinkCursor {
+      50% { opacity: 0; }
+    }
+
+    /* Secret Wax-Seal Finale Reveal */
+    #finaleSealBtn {
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+    }
+
+    #finaleSealBtn.cracked {
+      opacity: 0;
+      transform: scale(1.4) rotate(14deg);
+      pointer-events: none;
+    }
+
+    #finalePromise {
+      opacity: 0;
+      transform: translateY(20px) scale(0.96);
+      max-height: 0;
+      overflow: hidden;
+      transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), max-height 0.9s ease;
+    }
+
+    #finalePromise.revealed {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      max-height: 500px;
+    }
+
+    /* Floating UI Chrome */
+    .floating-ui {
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    .music-pill {
+      position: fixed;
+      right: 14px;
+      bottom: 16px;
+      z-index: 80;
+      background: linear-gradient(135deg, rgba(36, 14, 31, 0.88), rgba(14, 7, 17, 0.94));
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(244, 216, 168, 0.4);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55), 0 0 20px rgba(232, 160, 176, 0.22);
+    }
+
+    .music-pill.playing {
+      animation: musicGlow 3s ease-in-out infinite;
+    }
+
+    @keyframes musicGlow {
+      0%, 100% { box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55), 0 0 16px rgba(244, 216, 168, 0.25); }
+      50% { box-shadow: 0 12px 38px rgba(0, 0, 0, 0.55), 0 0 28px rgba(232, 160, 176, 0.55); }
+    }
+
+    .eq-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2.5px;
+      height: 14px;
+    }
+
+    .eq-bar {
+      width: 3px;
+      border-radius: 999px;
+      background: linear-gradient(to top, #e8a0b0, #f4d8a8);
+      height: 4px;
+    }
+
+    .music-pill.playing .eq-bar:nth-child(1) { animation: eqBounce 0.9s ease-in-out infinite 0.0s; }
+    .music-pill.playing .eq-bar:nth-child(2) { animation: eqBounce 0.75s ease-in-out infinite 0.2s; }
+    .music-pill.playing .eq-bar:nth-child(3) { animation: eqBounce 1.05s ease-in-out infinite 0.1s; }
+    .music-pill.playing .eq-bar:nth-child(4) { animation: eqBounce 0.8s ease-in-out infinite 0.32s; }
+
+    @keyframes eqBounce {
+      0%, 100% { height: 4px; }
+      50% { height: 14px; }
+    }
+
+    .hug-fab {
+      position: fixed;
+      left: 14px;
+      bottom: 16px;
+      z-index: 80;
+      background: linear-gradient(135deg, rgba(244, 216, 168, 0.94), rgba(232, 160, 176, 0.94));
+      color: #140812;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45), 0 0 22px rgba(232, 160, 176, 0.32);
+    }
+
+    .wallpaper-fab {
+      position: fixed;
+      top: 14px;
+      right: 14px;
+      z-index: 80;
+    }
+
+    .lang-fab {
+      position: fixed;
+      top: 14px;
+      left: 14px;
+      z-index: 80;
+    }
+
+    .lang-btn {
+      transition: all 0.25s ease;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, rgba(244, 216, 168, 0.95), rgba(232, 160, 176, 0.95));
+      color: #0e0711;
+      font-weight: 600;
+      box-shadow: 0 2px 10px rgba(244, 216, 168, 0.35);
+    }
+
+    /* Wallpaper / Screenshot Mode — cleanly hides floating chrome */
+    body.wallpaper-mode .floating-ui,
+    body.wallpaper-mode #scrollProgress,
+    body.wallpaper-mode #romanceCanvas,
+    body.wallpaper-mode #loveToast,
+    body.wallpaper-mode .scroll-cue {
+      opacity: 0 !important;
+      pointer-events: none !important;
+    }
+
+    #wallpaperHint {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-16px);
+      z-index: 120;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    body.wallpaper-mode #wallpaperHint.show-hint {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Toast Notification */
+    #loveToast {
+      position: fixed;
+      left: 50%;
+      bottom: 82px;
+      transform: translateX(-50%) translateY(18px);
+      z-index: 90;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      max-width: min(92vw, 420px);
+    }
+
+    #loveToast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Dynamic Particle Effects */
+    .burst-heart {
+      position: fixed;
+      pointer-events: none;
+      z-index: 125;
+      animation: floatUpFade var(--dur, 2s) cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes floatUpFade {
+      0% { opacity: 1; transform: translate(0, 0) scale(0.6) rotate(0deg); }
+      100% { opacity: 0; transform: translate(var(--tx, 0px), var(--ty, -220px)) scale(1.35) rotate(var(--rot, 25deg)); }
+    }
+
+    .falling-shower {
+      position: fixed;
+      top: -40px;
+      pointer-events: none;
+      z-index: 120;
+      animation: fallDrift var(--fall-dur, 4.5s) cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+    }
+
+    @keyframes fallDrift {
+      0% { opacity: 0.95; transform: translate3d(0, 0, 0) rotate(0deg) scale(0.9); }
+      50% { transform: translate3d(var(--drift-x, 40px), 52vh, 0) rotate(180deg) scale(1.1); }
+      100% { opacity: 0; transform: translate3d(calc(var(--drift-x, 40px) * -0.6), 108vh, 0) rotate(360deg) scale(0.95); }
+    }
+
+    .trail-dot {
+      position: fixed;
+      pointer-events: none;
+      z-index: 118;
+      border-radius: 999px;
+      animation: trailFade 0.8s ease-out forwards;
+    }
+
+    @keyframes trailFade {
+      0% { opacity: 0.9; transform: translate(-50%, -50%) scale(1); }
+      100% { opacity: 0; transform: translate(-50%, -120%) scale(0.2); }
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 7px; }
+    ::-webkit-scrollbar-track { background: #0e0711; }
+    ::-webkit-scrollbar-thumb { background: linear-gradient(#d4a373, #e8a0b0); border-radius: 999px; }
+  </style>
+</head>
+<body class="selection:bg-champagne/30 selection:text-champagne">
+
+  <!-- Ambient Glow & Interactive Canvas -->
+  <div class="ambient-bg"></div>
+  <canvas id="romanceCanvas"></canvas>
+  <div id="scrollProgress"></div>
+
+  <!-- Brief hint when entering Wallpaper Mode -->
+  <div id="wallpaperHint" data-i18n="wallpaperHint" class="glass-pill rounded-full px-5 py-2 text-xs text-champagne tracking-wider">
+    Wallpaper Mode &bull; Tap anywhere to bring controls back
+  </div>
+
+  <!-- =========================================================
+       1. INTERACTIVE ENVELOPE ENTRANCE
+       ========================================================= -->
+  <section id="splashScreen" aria-label="Opening Love Letter Envelope">
+    <div class="px-5 w-full max-w-lg text-center relative z-10">
+      <div
+        id="openEnvelopeBtn"
+        role="button"
+        tabindex="0"
+        class="envelope-card glass-card rounded-3xl p-8 sm:p-11 border border-champagne/35 relative overflow-hidden"
+      >
+        <div class="absolute -top-20 -right-20 w-44 h-44 rounded-full bg-champagne/10 blur-2xl pointer-events-none"></div>
+        <div class="absolute -bottom-20 -left-20 w-44 h-44 rounded-full bg-blush/10 blur-2xl pointer-events-none"></div>
+
+        <p data-i18n="envKicker" class="text-[11px] sm:text-xs tracking-[0.34em] uppercase text-champagne/80 mb-5">
+          A 4-Month Letter for
+        </p>
+
+        <!-- Glowing Wax Seal -->
+        <div class="wax-seal-pulse w-20 h-20 mx-auto mb-6 rounded-full bg-gradient-to-br from-[#c9975a] via-[#9e4359] to-[#5e1c2f] border-2 border-champagne/65 flex items-center justify-center">
+          <svg class="w-9 h-9 text-champagne drop-shadow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </div>
+
+        <h1 class="font-script text-5xl sm:text-6xl gold-shimmer leading-tight mb-2">
+          Dwi Putri
+        </h1>
+        <p class="font-serif italic text-xl sm:text-2xl text-roseSoft/90 mb-6">
+          Dwi Putri Atminingrum
+        </p>
+
+        <div class="h-px w-24 mx-auto bg-gradient-to-r from-transparent via-champagne/60 to-transparent mb-6"></div>
+
+        <p data-i18n="envSub" class="text-xs sm:text-sm text-white/75 tracking-wide mb-7">
+          Tap to Open &bull; A 4-Month Letter for Dwi Putri
+        </p>
+
+        <span class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-gradient-to-r from-champagne to-blush text-obsidian font-semibold text-xs sm:text-sm tracking-wider uppercase shadow-lg shadow-champagne/20">
+          <span data-i18n="envBtn">Open Envelope</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+          </svg>
+        </span>
+      </div>
+      <p data-i18n="envFooter" class="mt-5 text-[11px] tracking-[0.26em] uppercase text-white/45">
+        With All My Love &bull; Uzair Khan
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="relative z-10">
+
+    <!-- =========================================================
+         2. HERO SECTION
+         ========================================================= -->
+    <header class="min-h-screen flex flex-col items-center justify-center px-5 pt-20 pb-16 text-center relative">
+      <div class="max-w-4xl mx-auto relative">
+        <div class="hero-aurora"></div>
+
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass-pill text-[11px] sm:text-xs tracking-[0.28em] uppercase text-champagne mb-7">
+          <span class="w-1.5 h-1.5 rounded-full bg-blush animate-pulse"></span>
+          <span data-i18n="heroBadge">Celebrating 4 Months Together</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-blush animate-pulse"></span>
+        </div>
+
+        <h1 class="font-script text-6xl sm:text-7xl md:text-8xl lg:text-9xl gold-shimmer leading-[1.08] mb-5 drop-shadow-[0_10px_30px_rgba(244,216,168,0.2)]">
+          Uzair <span class="heartbeat text-blush mx-1 sm:mx-2 text-5xl sm:text-6xl md:text-7xl align-middle">&amp;</span> Dwi Putri
+        </h1>
+
+        <p data-i18n="heroQuote" class="font-serif italic text-xl sm:text-2xl md:text-3xl text-white/90 max-w-2xl mx-auto leading-relaxed mb-10">
+          “Four months ago my world found its softest light, its sweetest laughter, and its forever home in you.”
+        </p>
+
+        <!-- 3. LIVE MILESTONE CLOCK & CHAPTER RIBBON -->
+        <div class="max-w-2xl mx-auto mb-10">
+          <div class="grid grid-cols-4 gap-2.5 sm:gap-4 mb-5">
+            <div class="glass-card rounded-2xl py-3.5 px-2 sm:p-5">
+              <div id="clockDays" class="font-serif text-3xl sm:text-5xl font-semibold text-champagne tabular-nums">122</div>
+              <div data-i18n="clockDays" class="text-[9px] sm:text-[11px] uppercase tracking-[0.22em] text-white/65 mt-1">Days</div>
+            </div>
+            <div class="glass-card rounded-2xl py-3.5 px-2 sm:p-5">
+              <div id="clockHours" class="font-serif text-3xl sm:text-5xl font-semibold text-roseSoft tabular-nums">00</div>
+              <div data-i18n="clockHours" class="text-[9px] sm:text-[11px] uppercase tracking-[0.22em] text-white/65 mt-1">Hours</div>
+            </div>
+            <div class="glass-card rounded-2xl py-3.5 px-2 sm:p-5">
+              <div id="clockMinutes" class="font-serif text-3xl sm:text-5xl font-semibold text-champagne tabular-nums">00</div>
+              <div data-i18n="clockMinutes" class="text-[9px] sm:text-[11px] uppercase tracking-[0.22em] text-white/65 mt-1">Minutes</div>
+            </div>
+            <div class="glass-card rounded-2xl py-3.5 px-2 sm:p-5">
+              <div id="clockSeconds" class="font-serif text-3xl sm:text-5xl font-semibold text-roseSoft tabular-nums">00</div>
+              <div data-i18n="clockSeconds" class="text-[9px] sm:text-[11px] uppercase tracking-[0.22em] text-white/65 mt-1">Seconds</div>
+            </div>
+          </div>
+
+          <!-- Milestone Ribbon -->
+          <div class="inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 px-5 py-2 rounded-full glass-pill text-[11px] sm:text-xs tracking-[0.18em] uppercase text-champagne/90">
+            <span data-i18n="rib100">From 100 Days</span>
+            <span class="text-blush">&bull;</span>
+            <span data-i18n="rib3m">3 Months</span>
+            <span class="text-blush">&bull;</span>
+            <span data-i18n="rib4m" class="text-roseSoft font-semibold">Now 4 Months</span>
+          </div>
+        </div>
+
+        <!-- Scroll Cue -->
+        <a href="#memory-film" class="scroll-cue inline-flex flex-col items-center gap-2 text-champagne/75 hover:text-champagne transition">
+          <span data-i18n="scrollCue" class="text-[10px] uppercase tracking-[0.3em]">Scroll Our Story</span>
+          <span class="w-5 h-8 rounded-full border border-champagne/40 flex justify-center pt-1.5">
+            <span class="w-1 h-2 rounded-full bg-champagne animate-bounce"></span>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         4. CINEMATIC KEN BURNS MEMORY FILM PLAYER
+         ========================================================= -->
+    <section id="memory-film" class="py-20 sm:py-28 px-4 sm:px-6 reveal">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-10 sm:mb-12">
+          <p data-i18n="filmKicker" class="text-[11px] sm:text-xs uppercase tracking-[0.35em] text-champagne/80 mb-3">Now Playing</p>
+          <h2 data-i18n="filmTitle" class="font-script text-5xl sm:text-6xl gold-shimmer mb-3">Our Memory Film</h2>
+          <p data-i18n="filmSub" class="font-serif italic text-lg sm:text-xl text-white/75">
+            Four frames of the love we share
+          </p>
+        </div>
+
+        <div class="glass-card rounded-3xl p-3 sm:p-4 border border-champagne/30 shadow-2xl">
+          <div class="relative w-full aspect-[4/5] sm:aspect-[16/9] rounded-2xl overflow-hidden bg-obsidian">
+            <div id="reelSlidesContainer" class="absolute inset-0"></div>
+            <div class="light-leak"></div>
+
+            <!-- Romantic Overlay Caption -->
+            <div class="absolute inset-x-0 bottom-0 z-10 bg-gradient-to-t from-black/85 via-black/45 to-transparent pt-24 pb-6 px-5 sm:px-8">
+              <p id="reelChapterTag" class="text-[10px] sm:text-xs uppercase tracking-[0.3em] text-champagne mb-1.5">
+                Scene 01 &bull; Forever Starts Here
+              </p>
+              <h3 id="reelCaptionTitle" class="font-serif italic text-2xl sm:text-3xl md:text-4xl text-white drop-shadow mb-1">
+                Warm hugs that feel like home.
+              </h3>
+              <p id="reelCaptionSub" class="text-xs sm:text-sm text-roseSoft/85">
+                Uzair &amp; Dwi Putri &bull; 4 Months Together
+              </p>
+            </div>
+          </div>
+
+          <!-- Film Controls -->
+          <div class="mt-4 px-2 pb-1">
+            <div class="w-full h-1.5 bg-white/10 rounded-full overflow-hidden mb-4">
+              <div id="reelProgressBar" class="h-full bg-gradient-to-r from-goldMuted via-blush to-champagne w-0 transition-all duration-100"></div>
+            </div>
+
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-2 sm:gap-3">
+                <button id="prevSceneBtn" class="p-2.5 sm:p-3 rounded-full glass-pill text-champagne hover:bg-champagne/20 transition active:scale-95" aria-label="Previous Scene">
+                  <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+                  </svg>
+                </button>
+                <button id="playPauseBtn" class="px-5 py-2.5 sm:py-3 rounded-full bg-gradient-to-r from-champagne to-blush text-obsidian font-semibold text-xs sm:text-sm tracking-wider uppercase flex items-center gap-2 shadow-lg hover:brightness-110 transition active:scale-95">
+                  <svg id="playPauseIcon" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                  </svg>
+                  <span id="playPauseLabel">Pause Film</span>
+                </button>
+                <button id="nextSceneBtn" class="p-2.5 sm:p-3 rounded-full glass-pill text-champagne hover:bg-champagne/20 transition active:scale-95" aria-label="Next Scene">
+                  <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+              <div id="reelCounter" class="text-xs sm:text-sm font-serif text-champagne/90 tracking-widest">
+                01 / 04
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. GLASSMORPHISM PHOTO GALLERY WITH LIGHTBOX
+         ========================================================= -->
+    <section id="gallery" class="py-20 sm:py-28 px-4 sm:px-6 reveal">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-14">
+          <p data-i18n="galKicker" class="text-[11px] sm:text-xs uppercase tracking-[0.35em] text-champagne/80 mb-3">Treasured Moments</p>
+          <h2 data-i18n="galTitle" class="font-script text-5xl sm:text-6xl gold-shimmer mb-3">Our Memory Gallery</h2>
+          <p data-i18n="galSub" class="font-serif italic text-lg sm:text-xl text-white/75">
+            Tap any photograph to view it up close
+          </p>
+        </div>
+
+        <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Injected cleanly via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. 4-MONTH LOVE TIMELINE
+         ========================================================= -->
+    <section id="timeline" class="py-20 sm:py-28 px-4 sm:px-6 reveal">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-16">
+          <p data-i18n="tlKicker" class="text-[11px] sm:text-xs uppercase tracking-[0.35em] text-champagne/80 mb-3">Every Chapter With You</p>
+          <h2 data-i18n="tlTitle" class="font-script text-5xl sm:text-6xl gold-shimmer mb-3">Our 4-Month Timeline</h2>
+          <p data-i18n="tlSub" class="font-serif italic text-lg sm:text-xl text-white/75">
+            From our very first hello to today
+          </p>
+        </div>
+
+        <div class="relative space-y-8 sm:space-y-10 before:content-[''] before:absolute before:left-5 sm:before:left-1/2 before:top-2 before:bottom-2 before:w-px before:bg-gradient-to-b before:from-champagne/10 before:via-champagne/55 before:to-blush/20">
+          <!-- Month 1 -->
+          <div class="relative flex flex-col sm:flex-row items-start sm:items-center sm:justify-between gap-4 reveal">
+            <div class="pl-14 sm:pl-0 sm:w-[46%] sm:text-right">
+              <div class="glass-card tilt-card rounded-2xl p-6">
+                <div class="tilt-sheen"></div>
+                <span data-i18n="tl1Tag" class="text-[11px] uppercase tracking-[0.28em] text-champagne">Month 1</span>
+                <h3 data-i18n="tl1Title" class="font-serif text-2xl sm:text-3xl text-white mt-1 mb-2">The Softest Beginning</h3>
+                <p data-i18n="tl1Desc" class="text-sm text-white/75 leading-relaxed">
+                  Every ordinary day turned golden the moment you walked into my life. Your smile quietly became my favorite view.
+                </p>
+              </div>
+            </div>
+            <div class="absolute left-5 sm:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-champagne ring-4 ring-champagne/25 shadow-[0_0_15px_rgba(244,216,168,0.8)]"></div>
+            <div class="hidden sm:block sm:w-[46%]"></div>
+          </div>
+
+          <!-- Month 2 -->
+          <div class="relative flex flex-col sm:flex-row items-start sm:items-center sm:justify-between gap-4 reveal">
+            <div class="hidden sm:block sm:w-[46%]"></div>
+            <div class="absolute left-5 sm:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-blush ring-4 ring-blush/25 shadow-[0_0_15px_rgba(232,160,176,0.8)]"></div>
+            <div class="pl-14 sm:pl-0 sm:w-[46%]">
+              <div class="glass-card tilt-card rounded-2xl p-6">
+                <div class="tilt-sheen"></div>
+                <span data-i18n="tl2Tag" class="text-[11px] uppercase tracking-[0.28em] text-blush">Month 2</span>
+                <h3 data-i18n="tl2Title" class="font-serif text-2xl sm:text-3xl text-white mt-1 mb-2">Falling Deeper</h3>
+                <p data-i18n="tl2Desc" class="text-sm text-white/75 leading-relaxed">
+                  Warm café lights, late-night talks, and learning all the gentle little ways your heart shines so brightly.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 90 Days / 3 Months -->
+          <div class="relative flex flex-col sm:flex-row items-start sm:items-center sm:justify-between gap-4 reveal">
+            <div class="pl-14 sm:pl-0 sm:w-[46%] sm:text-right">
+              <div class="glass-card tilt-card rounded-2xl p-6">
+                <div class="tilt-sheen"></div>
+                <span data-i18n="tl3Tag" class="text-[11px] uppercase tracking-[0.28em] text-champagne">90 Days &bull; Month 3</span>
+                <h3 data-i18n="tl3Title" class="font-serif text-2xl sm:text-3xl text-white mt-1 mb-2">Ninety Days of Happiness</h3>
+                <p data-i18n="tl3Desc" class="text-sm text-white/75 leading-relaxed">
+                  Four months of laughter, patience, and quiet peace. Being beside you feels like coming home after a long journey.
+                </p>
+              </div>
+            </div>
+            <div class="absolute left-5 sm:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-champagne ring-4 ring-champagne/25 shadow-[0_0_15px_rgba(244,216,168,0.8)]"></div>
+            <div class="hidden sm:block sm:w-[46%]"></div>
+          </div>
+
+          <!-- 100 Days -->
+          <div class="relative flex flex-col sm:flex-row items-start sm:items-center sm:justify-between gap-4 reveal">
+            <div class="hidden sm:block sm:w-[46%]"></div>
+            <div class="absolute left-5 sm:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-roseSoft ring-4 ring-roseSoft/25 shadow-[0_0_15px_rgba(247,202,208,0.8)]"></div>
+            <div class="pl-14 sm:pl-0 sm:w-[46%]">
+              <div class="glass-card tilt-card rounded-2xl p-6">
+                <div class="tilt-sheen"></div>
+                <span data-i18n="tl4Tag" class="text-[11px] uppercase tracking-[0.28em] text-roseSoft">100 Days</span>
+                <h3 data-i18n="tl4Title" class="font-serif text-2xl sm:text-3xl text-white mt-1 mb-2">Our First 100 Days</h3>
+                <p data-i18n="tl4Desc" class="text-sm text-white/75 leading-relaxed">
+                  Holding hands across the table, grateful for a hundred sunlit and quiet days side by side with my sweetest wife.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Month 4 (Today) -->
+          <div class="relative flex flex-col sm:flex-row items-start sm:items-center sm:justify-between gap-4 reveal">
+            <div class="pl-14 sm:pl-0 sm:w-[46%] sm:text-right">
+              <div class="glass-card tilt-card rounded-2xl p-6 border border-champagne/45">
+                <div class="tilt-sheen"></div>
+                <span data-i18n="tl5Tag" class="text-[11px] uppercase tracking-[0.28em] text-champagne">Month 4 &bull; Today</span>
+                <h3 data-i18n="tl5Title" class="font-serif text-2xl sm:text-3xl text-white mt-1 mb-2">Forever Begins Here</h3>
+                <p data-i18n="tl5Desc" class="text-sm text-white/75 leading-relaxed">
+                  Four months down, a lifetime left to write. Thank you for being my heart, my calm, and my blessing, Dwi Putri.
+                </p>
+              </div>
+            </div>
+            <div class="absolute left-5 sm:left-1/2 -translate-x-1/2 w-5 h-5 rounded-full bg-gradient-to-br from-champagne to-blush ring-4 ring-champagne/30 shadow-[0_0_20px_rgba(244,216,168,0.95)]"></div>
+            <div class="hidden sm:block sm:w-[46%]"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. INTERACTIVE "OPEN WHEN..." SEALED GLASS CARDS
+         ========================================================= -->
+    <section id="open-when" class="py-20 sm:py-28 px-4 sm:px-6 reveal">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+          <p data-i18n="owKicker" class="text-[11px] sm:text-xs uppercase tracking-[0.35em] text-champagne/80 mb-3">Little Notes For Anytime</p>
+          <h2 data-i18n="owTitle" class="font-script text-5xl sm:text-6xl gold-shimmer mb-3">Open When...</h2>
+          <p data-i18n="owSub" class="font-serif italic text-lg sm:text-xl text-white/75">
+            Tap a sealed card whenever your heart needs a reminder
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+          <!-- Card 1 -->
+          <div class="open-when-card glass-card rounded-2xl p-6 border border-champagne/25" role="button" tabindex="0" aria-expanded="false">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5">
+                <span class="w-10 h-10 rounded-full bg-gradient-to-br from-champagne/25 to-blush/25 border border-champagne/40 flex items-center justify-center text-champagne shrink-0">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </span>
+                <h3 data-i18n="ow1Title" class="font-serif text-xl sm:text-2xl text-white">Open when you miss me</h3>
+              </div>
+              <svg class="open-when-chevron w-5 h-5 text-champagne/75 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </div>
+            <div class="open-when-body">
+              <div class="open-when-inner">
+                <p data-i18n="ow1Body" class="font-serif italic text-lg text-roseSoft/95 leading-relaxed pt-4 mt-4 border-t border-champagne/15">
+                  Close your eyes for three seconds and remember our warmest hug. Distance is only a pause between seeing each other again—I am always thinking of you, Dwi Putri.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="open-when-card glass-card rounded-2xl p-6 border border-champagne/25" role="button" tabindex="0" aria-expanded="false">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5">
+                <span class="w-10 h-10 rounded-full bg-gradient-to-br from-champagne/25 to-blush/25 border border-champagne/40 flex items-center justify-center text-champagne shrink-0">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3a9 9 0 109 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 01-4.4 2.26 5.403 5.403 0 01-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+                </span>
+                <h3 data-i18n="ow2Title" class="font-serif text-xl sm:text-2xl text-white">Open when you're tired</h3>
+              </div>
+              <svg class="open-when-chevron w-5 h-5 text-champagne/75 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </div>
+            <div class="open-when-body">
+              <div class="open-when-inner">
+                <p data-i18n="ow2Body" class="font-serif italic text-lg text-roseSoft/95 leading-relaxed pt-4 mt-4 border-t border-champagne/15">
+                  You don’t have to carry the whole world today, my love. Rest gently, drink some water, and let your mind breathe. I am so proud of you, always.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="open-when-card glass-card rounded-2xl p-6 border border-champagne/25" role="button" tabindex="0" aria-expanded="false">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5">
+                <span class="w-10 h-10 rounded-full bg-gradient-to-br from-champagne/25 to-blush/25 border border-champagne/40 flex items-center justify-center text-champagne shrink-0">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.35 10.04A7.49 7.49 0 0012 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 000 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+                </span>
+                <h3 data-i18n="ow3Title" class="font-serif text-xl sm:text-2xl text-white">Open on a rainy day</h3>
+              </div>
+              <svg class="open-when-chevron w-5 h-5 text-champagne/75 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </div>
+            <div class="open-when-body">
+              <div class="open-when-inner">
+                <p data-i18n="ow3Body" class="font-serif italic text-lg text-roseSoft/95 leading-relaxed pt-4 mt-4 border-t border-champagne/15">
+                  Imagine us sitting by the window with two warm cups of coffee, listening to the rain fall while I hold your hand and make you laugh.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="open-when-card glass-card rounded-2xl p-6 border border-champagne/25" role="button" tabindex="0" aria-expanded="false">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5">
+                <span class="w-10 h-10 rounded-full bg-gradient-to-br from-champagne/25 to-blush/25 border border-champagne/40 flex items-center justify-center text-champagne shrink-0">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </span>
+                <h3 data-i18n="ow4Title" class="font-serif text-xl sm:text-2xl text-white">Open when you want to smile</h3>
+              </div>
+              <svg class="open-when-chevron w-5 h-5 text-champagne/75 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </div>
+            <div class="open-when-body">
+              <div class="open-when-inner">
+                <p data-i18n="ow4Body" class="font-serif italic text-lg text-roseSoft/95 leading-relaxed pt-4 mt-4 border-t border-champagne/15">
+                  Reminder: you are the cutest, kindest, most wonderful wife in the entire universe—and you officially have my heart forever.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. TYPEWRITER LOVE LETTER
+         ========================================================= -->
+    <section id="love-letter" class="py-20 sm:py-28 px-4 sm:px-6 reveal">
+      <div class="max-w-3xl mx-auto">
+        <div class="glass-card rounded-3xl p-7 sm:p-12 border border-champagne/35 relative overflow-hidden">
+          <div class="text-center mb-8">
+            <p data-i18n="letterKicker" class="text-[11px] sm:text-xs uppercase tracking-[0.35em] text-champagne/80 mb-2">From My Heart To Yours</p>
+            <h2 data-i18n="letterTitle" class="font-script text-5xl sm:text-6xl gold-shimmer">A Letter For You</h2>
+          </div>
+
+          <div class="font-serif text-lg sm:text-xl md:text-[22px] leading-[1.9] text-white/92 min-h-[250px] whitespace-pre-line">
+            <span id="typewriterText" class="typing-cursor"></span>
+          </div>
+
+          <div class="mt-10 pt-7 border-t border-champagne/20 flex flex-col sm:flex-row items-center justify-between gap-5">
+            <div class="text-center sm:text-left">
+              <p data-i18n="letterSign" class="text-xs uppercase tracking-[0.25em] text-white/55">Forever &amp; Always</p>
+              <p class="font-script text-3xl sm:text-4xl text-champagne mt-1">Uzair Khan</p>
+            </div>
+            <button
+              id="showerHeartsBtn"
+              class="px-7 py-3.5 rounded-full bg-gradient-to-r from-champagne via-roseSoft to-blush text-obsidian font-semibold text-xs sm:text-sm tracking-wider uppercase shadow-xl shadow-blush/25 hover:brightness-110 transition active:scale-95 flex items-center gap-2"
+            >
+              <span data-i18n="showerBtn">Shower Her With Hearts</span>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. SECRET WAX-SEAL FINALE ("ONE LAST PROMISE")
+         ========================================================= -->
+    <section id="finale" class="py-20 sm:py-28 px-4 sm:px-6 text-center reveal">
+      <div class="max-w-2xl mx-auto">
+        <p data-i18n="finKicker" class="text-[11px] sm:text-xs uppercase tracking-[0.35em] text-champagne/80 mb-3">Before You Go</p>
+        <h2 data-i18n="finTitle" class="font-script text-5xl sm:text-6xl gold-shimmer mb-4">One Last Promise</h2>
+        <p data-i18n="finSub" class="font-serif italic text-lg text-white/70 mb-10">
+          Tap the crimson seal below to unlock my closing promise
+        </p>
+
+        <div class="relative flex flex-col items-center justify-center">
+          <button
+            id="finaleSealBtn"
+            type="button"
+            class="wax-seal-pulse w-24 h-24 rounded-full bg-gradient-to-br from-[#b83b52] via-[#7c1d32] to-[#470f1d] border-2 border-champagne/75 flex flex-col items-center justify-center text-champagne shadow-2xl hover:scale-105 active:scale-95"
+            aria-label="Break the Wax Seal for One Last Promise"
+          >
+            <svg class="w-8 h-8 mb-0.5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <span data-i18n="finTap" class="text-[9px] uppercase tracking-[0.2em]">Tap</span>
+          </button>
+
+          <div id="finalePromise" class="glass-card rounded-3xl p-8 sm:p-10 border border-champagne/40 mt-2 w-full">
+            <p data-i18n="finPromiseTitle" class="font-script text-4xl sm:text-5xl text-champagne mb-4">My Promise To You</p>
+            <p data-i18n="finPromiseBody" class="font-serif italic text-xl sm:text-2xl leading-relaxed text-white/95 mb-5">
+              “No matter how many months or years pass, I promise to listen with patience, hold you with gentleness, and love you a little more every single sunrise.”
+            </p>
+            <p data-i18n="finPromiseSign" class="text-xs uppercase tracking-[0.28em] text-blush">
+              Always Yours &bull; Uzair Khan
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-14 px-5 text-center border-t border-champagne/15">
+      <p class="font-script text-4xl sm:text-5xl gold-shimmer mb-2">
+        Uzair &amp; Dwi Putri
+      </p>
+      <p data-i18n="footerSub" class="font-serif italic text-base sm:text-lg text-roseSoft/80 mb-6">
+        Happy 4 Months Anniversary &bull; From 100 Days to Forever
+      </p>
+      <button
+        id="replayIntroBtn"
+        data-i18n="replayBtn"
+        class="floating-ui px-5 py-2.5 rounded-full glass-pill text-xs uppercase tracking-[0.25em] text-champagne hover:bg-champagne/15 transition"
+      >
+        Replay Envelope
+      </button>
+    </footer>
+  </main>
+
+  <!-- Fullscreen Lightbox Modal -->
+  <div id="lightboxModal" class="fixed inset-0 z-[110] hidden items-center justify-center bg-black/92 backdrop-blur-md p-4 sm:p-8">
+    <button id="closeLightboxBtn" class="absolute top-5 right-5 w-11 h-11 rounded-full glass-pill text-champagne flex items-center justify-center hover:bg-champagne/20 transition" aria-label="Close Lightbox">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+      </svg>
+    </button>
+    <div class="max-w-4xl w-full text-center">
+      <img id="lightboxImg" src="" alt="Anniversary Memory" class="max-h-[75vh] mx-auto rounded-2xl border border-champagne/40 shadow-2xl object-contain" />
+      <p id="lightboxCaption" class="font-serif italic text-xl sm:text-2xl text-roseSoft mt-5"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       10. FLOATING CONTROLS & OPTIONAL MP3 HOOK
+       ========================================================= -->
+  <!-- Optional real MP3 slot: upload a music.mp3 to GitHub later to override the built-in lullaby -->
+  <audio id="customMusic" src="./music.mp3" loop preload="none"></audio>
+
+  <!-- Floating Language Toggle Pill (EN | ID) -->
+  <div
+    id="langTogglePill"
+    class="lang-fab floating-ui glass-pill rounded-full p-1 flex items-center gap-0.5 text-[11px] uppercase tracking-[0.16em]"
+    role="group"
+    aria-label="Language Switcher"
+  >
+    <button
+      type="button"
+      id="langEnBtn"
+      data-lang="en"
+      class="lang-btn active px-3 py-1.5 rounded-full text-champagne"
+    >
+      EN
+    </button>
+    <button
+      type="button"
+      id="langIdBtn"
+      data-lang="id"
+      class="lang-btn px-3 py-1.5 rounded-full text-champagne"
+    >
+      ID
+    </button>
+  </div>
+
+  <!-- Wallpaper / Screenshot Mode Toggle -->
+  <button
+    id="wallpaperBtn"
+    type="button"
+    class="wallpaper-fab floating-ui glass-pill rounded-full p-2.5 sm:px-4 sm:py-2.5 flex items-center gap-2 text-champagne hover:bg-champagne/15 transition"
+    aria-label="Toggle Wallpaper Screenshot Mode"
+    title="Wallpaper / Screenshot Mode"
+  >
+    <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/>
+      <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+    </svg>
+    <span data-i18n="cleanView" class="hidden sm:inline text-[11px] uppercase tracking-[0.2em]">Clean View</span>
+  </button>
+
+  <!-- Floating Send a Hug Button -->
+  <button
+    id="sendHugBtn"
+    type="button"
+    class="hug-fab floating-ui rounded-full px-4 py-2.5 sm:px-5 sm:py-3 flex items-center gap-2 font-semibold text-xs sm:text-sm tracking-wide hover:brightness-105 active:scale-95 transition"
+    aria-label="Send a Hug"
+  >
+    <span class="heartbeat text-base leading-none">&hearts;</span>
+    <span data-i18n="hugBtn">Send a Hug</span>
+  </button>
+
+  <!-- Floating Send a Hug Button -->
+  <button
+    id="sendHugBtn"
+    type="button"
+    class="hug-fab floating-ui rounded-full px-4 py-2.5 sm:px-5 sm:py-3 flex items-center gap-2 font-semibold text-xs sm:text-sm tracking-wide hover:brightness-105 active:scale-95 transition"
+    aria-label="Send a Hug"
+  >
+    <span class="heartbeat text-base leading-none">&hearts;</span>
+    <span>Send a Hug</span>
+  </button>
+
+  <!-- Toast Notification -->
+  <div id="loveToast" class="glass-card rounded-full px-6 py-3 border border-champagne/45 text-center shadow-2xl">
+    <p id="loveToastText" class="font-serif italic text-base sm:text-lg text-champagne whitespace-nowrap">
+      Sending you the warmest hug, Dwi Putri!
+    </p>
+  </div>
+
+  <!-- Floating Music Pill -->
+  <button
+    id="musicToggleBtn"
+    type="button"
+    class="music-pill floating-ui rounded-full px-4 py-2.5 sm:px-5 sm:py-3 flex items-center gap-3 text-champagne"
+    aria-label="Toggle Romantic Music"
+  >
+    <span class="eq-bars" aria-hidden="true">
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+    </span>
+    <span id="musicLabel" class="text-[11px] sm:text-xs font-medium tracking-[0.18em] uppercase">Play Music</span>
+  </button>
+
+  <script>
+    /* =========================================================
+       EDITABLE ANNIVERSARY START DATE (Defaults to ~122 days ago)
+       ========================================================= */
+    const ANNIVERSARY_START = "2026-08-19T00:00:00";
+
+    /* =========================================================
+       LOCAL PHOTO GALLERY & MEMORY FILM DATA
+       Exact relative filenames for GitHub Pages
+       ========================================================= */
+    const memories = [
+      {
+        src: '1000009007.jpg',
+        tag: { en: 'Scene 01 • Safe In Your Arms', id: 'Adegan 01 • Aman Dalam Pelukanmu' },
+        title: { en: 'Warm hugs that feel like home.', id: 'Pelukan hangat yang terasa seperti rumah.' },
+        tilt: '-1.4deg',
+      },
+      {
+        src: '1000009008.jpg',
+        tag: { en: 'Scene 02 • Sweetest Smiles', id: 'Adegan 02 • Senyuman Termanis' },
+        title: { en: 'Café lights and my favorite smile.', id: 'Lampu kafe dan senyuman favoritku.' },
+        tilt: '1.2deg',
+      },
+      {
+        src: '1000009009.jpg',
+        tag: { en: 'Scene 03 • Just You & Me', id: 'Adegan 03 • Hanya Kamu & Aku' },
+        title: { en: 'The quiet way you look at me.', id: 'Cara lembutmu menatapku.' },
+        tilt: '-1.1deg',
+      },
+      {
+        src: '1000009010.jpg',
+        tag: { en: 'Scene 04 • Four Months Collage', id: 'Adegan 04 • Kolase Tiga Bulan' },
+        title: { en: 'Four months of love, laughter, and you.', id: 'Tiga bulan penuh cinta, tawa, dan dirimu.' },
+        tilt: '1.4deg',
+      },
+    ];
+
+    /* =========================================================
+       COMPLETE EN / ID TRANSLATION DICTIONARY
+       ========================================================= */
+    const i18n = {
+      en: {
+        wallpaperHint: 'Wallpaper Mode • Tap anywhere to bring controls back',
+        envKicker: 'A 4-Month Letter for',
+        envSub: 'Tap to Open • A 4-Month Letter for Dwi Putri',
+        envBtn: 'Open Envelope',
+        envFooter: 'With All My Love • Uzair Khan',
+        heroBadge: 'Celebrating 4 Months Together',
+        heroQuote: '“Four months ago my world found its softest light, its sweetest laughter, and its forever home in you.”',
+        clockDays: 'Days',
+        clockHours: 'Hours',
+        clockMinutes: 'Minutes',
+        clockSeconds: 'Seconds',
+        rib100: 'From 100 Days',
+        rib3m: '3 Months',
+        rib4m: 'Now 4 Months',
+        scrollCue: 'Scroll Our Story',
+        filmKicker: 'Now Playing',
+        filmTitle: 'Our Memory Film',
+        filmSub: 'Four frames of the love we share',
+        reelSub: 'Uzair & Dwi Putri • 4 Months Together',
+        playFilm: 'Play Film',
+        pauseFilm: 'Pause Film',
+        galKicker: 'Treasured Moments',
+        galTitle: 'Our Memory Gallery',
+        galSub: 'Tap any photograph to view it up close',
+        tlKicker: 'Every Chapter With You',
+        tlTitle: 'Our 4-Month Timeline',
+        tlSub: 'From our very first hello to today',
+        tl1Tag: 'Month 1',
+        tl1Title: 'The Softest Beginning',
+        tl1Desc: 'Every ordinary day turned golden the moment you walked into my life. Your smile quietly became my favorite view.',
+        tl2Tag: 'Month 2',
+        tl2Title: 'Falling Deeper',
+        tl2Desc: 'Warm café lights, late-night talks, and learning all the gentle little ways your heart shines so brightly.',
+        tl3Tag: '90 Days • Month 3',
+        tl3Title: 'Ninety Days of Happiness',
+        tl3Desc: 'Four months of laughter, patience, and quiet peace. Being beside you feels like coming home after a long journey.',
+        tl4Tag: '100 Days',
+        tl4Title: 'Our First 100 Days',
+        tl4Desc: 'Holding hands across the table, grateful for a hundred sunlit and quiet days side by side with my sweetest wife.',
+        tl5Tag: 'Month 4 • Today',
+        tl5Title: 'Forever Begins Here',
+        tl5Desc: 'Four months down, a lifetime left to write. Thank you for being my heart, my calm, and my blessing, Dwi Putri.',
+        owKicker: 'Little Notes For Anytime',
+        owTitle: 'Open When...',
+        owSub: 'Tap a sealed card whenever your heart needs a reminder',
+        ow1Title: 'Open when you miss me',
+        ow1Body: 'Close your eyes for three seconds and remember our warmest hug. Distance is only a pause between seeing each other again—I am always thinking of you, Dwi Putri.',
+        ow2Title: 'Open when you\'re tired',
+        ow2Body: 'You don’t have to carry the whole world today, my love. Rest gently, drink some water, and let your mind breathe. I am so proud of you, always.',
+        ow3Title: 'Open on a rainy day',
+        ow3Body: 'Imagine us sitting by the window with two warm cups of coffee, listening to the rain fall while I hold your hand and make you laugh.',
+        ow4Title: 'Open when you want to smile',
+        ow4Body: 'Reminder: you are the cutest, kindest, most wonderful wife in the entire universe—and you officially have my heart forever.',
+        letterKicker: 'From My Heart To Yours',
+        letterTitle: 'A Letter For You',
+        letterSign: 'Forever & Always',
+        showerBtn: 'Shower Her With Hearts',
+        finKicker: 'Before You Go',
+        finTitle: 'One Last Promise',
+        finSub: 'Tap the crimson seal below to unlock my closing promise',
+        finTap: 'Tap',
+        finPromiseTitle: 'My Promise To You',
+        finPromiseBody: '“No matter how many months or years pass, I promise to listen with patience, hold you with gentleness, and love you a little more every single sunrise.”',
+        finPromiseSign: 'Always Yours • Uzair Khan',
+        footerSub: 'Happy 4 Months Anniversary • From 100 Days to Forever',
+        replayBtn: 'Replay Envelope',
+        cleanView: 'Clean View',
+        hugBtn: 'Send a Hug',
+        playMusic: 'Play Music',
+        playingMusic: 'Playing',
+        letterContent: `My dearest wife, Dwi Putri Atminingrum,
+
+Happy 4 months anniversary, my love.
+
+It still amazes me how peacefully and completely you changed my world. In just four months, your smile has become my favorite morning light, your laughter my favorite melody, and your warm embrace the safest home I have ever known.
+
+From our first days together, to ninety days of happiness, our first 100 days side by side, and right here at four months—every chapter with you feels softer, brighter, and sweeter than the last.
+
+Thank you for loving me with so much grace and kindness. I promise to keep choosing you, cherishing you, and building a lifetime of quiet, beautiful memories with you.`,
+        hugMessages: [
+          'Sending you the warmest hug, Dwi Putri!',
+          'Forever yours, Uzair Khan ♥',
+          'Four months down, a lifetime to go.',
+          'My heart feels at home with you.',
+          'You are my sweetest blessing, my love.',
+        ],
+      },
+      id: {
+        wallpaperHint: 'Mode Wallpaper • Ketuk di mana saja untuk memunculkan tombol',
+        envKicker: 'Surat 4 Bulan Untuk',
+        envSub: 'Ketuk untuk Membuka • Surat 4 Bulan untuk Dwi Putri',
+        envBtn: 'Buka Amplop',
+        envFooter: 'Dengan Seluruh Cintaku • Uzair Khan',
+        heroBadge: 'Merayakan 4 Bulan Bersama',
+        heroQuote: '“Empat bulan lalu duniaku menemukan cahaya terlembutnya, tawa termanisnya, dan rumah selamanya di dalam dirimu.”',
+        clockDays: 'Hari',
+        clockHours: 'Jam',
+        clockMinutes: 'Menit',
+        clockSeconds: 'Detik',
+        rib100: 'Dari 100 Hari',
+        rib3m: '3 Bulan',
+        rib4m: 'Kini 4 Bulan',
+        scrollCue: 'Gulir Kisah Kita',
+        filmKicker: 'Sedang Diputar',
+        filmTitle: 'Film Kenangan Kita',
+        filmSub: 'Empat bingkai cinta yang kita bagi bersama',
+        reelSub: 'Uzair & Dwi Putri • 4 Bulan Bersama',
+        playFilm: 'Putar Film',
+        pauseFilm: 'Jeda Film',
+        galKicker: 'Momen Berharga',
+        galTitle: 'Galeri Kenangan Kita',
+        galSub: 'Ketuk foto mana saja untuk melihat lebih dekat',
+        tlKicker: 'Setiap Babak Bersamamu',
+        tlTitle: 'Perjalanan 4 Bulan Kita',
+        tlSub: 'Dari sapaan pertama hingga hari ini',
+        tl1Tag: 'Bulan 1',
+        tl1Title: 'Awal yang Paling Lembut',
+        tl1Desc: 'Setiap hari biasa berubah menjadi keemasan sejak kamu hadir di hidupku. Senyummu diam-diam menjadi pemandangan favoritku.',
+        tl2Tag: 'Bulan 2',
+        tl2Title: 'Jatuh Cinta Lebih Dalam',
+        tl2Desc: 'Lampu kafe yang hangat, obrolan larut malam, dan mengenal setiap sisi lembut hatimu yang begitu bersinar.',
+        tl3Tag: '90 Hari • Bulan 3',
+        tl3Title: 'Sembilan Puluh Hari Bahagia',
+        tl3Desc: 'Tiga bulan penuh tawa, kesabaran, dan kedamaian. Berada di sisimu terasa seperti pulang ke rumah setelah perjalanan panjang.',
+        tl4Tag: '100 Hari',
+        tl4Title: '100 Hari Pertama Kita',
+        tl4Desc: 'Berpegangan tangan di meja yang sama, bersyukur atas seratus hari cerah maupun tenang berdampingan dengan istriku tercinta.',
+        tl5Tag: 'Bulan 4 • Hari Ini',
+        tl5Title: 'Selamanya Dimulai di Sini',
+        tl5Desc: 'Empat bulan telah berlalu, masih ada seumur hidup untuk kita tulis bersama. Terima kasih sudah menjadi hatiku, tenangku, dan anugerahku, Dwi Putri.',
+        owKicker: 'Catatan Kecil Kapan Saja',
+        owTitle: 'Buka Saat...',
+        owSub: 'Ketuk kartu tersegel kapan pun hatimu butuh pengingat',
+        ow1Title: 'Buka saat kamu merindukanku',
+        ow1Body: 'Pejamkan matamu tiga detik dan ingat pelukan terhangat kita. Jarak hanyalah jeda sebelum kita bertemu lagi—aku selalu memikirkanmu, Dwi Putri.',
+        ow2Title: 'Buka saat kamu lelah',
+        ow2Body: 'Kamu tidak harus memikul seluruh dunia hari ini, sayangku. Istirahatlah dengan tenang, minum air, dan biarkan pikiranmu bernapas. Aku selalu bangga padamu.',
+        ow3Title: 'Buka di hari hujan',
+        ow3Body: 'Bayangkan kita duduk di dekat jendela dengan dua cangkir kopi hangat, mendengarkan hujan turun sementara aku menggenggam tanganmu dan membuatmu tertawa.',
+        ow4Title: 'Buka saat kamu ingin tersenyum',
+        ow4Body: 'Pengingat: kamu adalah istri paling manis, paling baik, dan paling luar biasa di seluruh semesta—dan hatiku resmi milikmu selamanya.',
+        letterKicker: 'Dari Hatiku Untuk Hatimu',
+        letterTitle: 'Sepucuk Surat Untukmu',
+        letterSign: 'Selamanya & Sentiasa',
+        showerBtn: 'Taburi Hati Untuknya',
+        finKicker: 'Sebelum Kamu Pergi',
+        finTitle: 'Satu Janji Terakhir',
+        finSub: 'Ketuk segel merah di bawah untuk membuka janji penutupku',
+        finTap: 'Ketuk',
+        finPromiseTitle: 'Janjiku Untukmu',
+        finPromiseBody: '“Tidak peduli berapa banyak bulan atau tahun yang berlalu, aku berjanji untuk mendengarkan dengan sabar, memelukmu dengan lembut, dan mencintaimu sedikit lebih dalam di setiap fajar.”',
+        finPromiseSign: 'Selalu Milikmu • Uzair Khan',
+        footerSub: 'Selamat Hari Jadi ke-4 Bulan • Dari 100 Hari Menuju Selamanya',
+        replayBtn: 'Ulangi Amplop',
+        cleanView: 'Tampilan Bersih',
+        hugBtn: 'Kirim Pelukan',
+        playMusic: 'Putar Musik',
+        playingMusic: 'Diputar',
+        letterContent: `Istriku tercinta, Dwi Putri Atminingrum,
+
+Selamat hari jadi 4 bulan, sayangku.
+
+Aku masih takjub betapa tenang dan sempurnanya caramu mengubah duniaku. Hanya dalam empat bulan, senyummu telah menjadi cahaya pagi favoritku, tawamu menjadi melodi terindahku, dan pelukan hangatmu menjadi rumah paling aman yang pernah kukenal.
+
+Dari hari-hari pertama kita bersama, menuju sembilan puluh hari bahagia, 100 hari pertama kita berdampingan, hingga tepat di empat bulan ini—setiap babak bersamamu terasa lebih lembut, lebih cerah, dan lebih manis dari sebelumnya.
+
+Terima kasih sudah mencintaiku dengan begitu anggun dan tulus. Aku berjanji untuk terus memilihmu, menjagamu, dan membangun seumur hidup penuh kenangan indah dan tenang bersamamu.`,
+        hugMessages: [
+          'Mengirimkan pelukan terhangat untukmu, Dwi Putri!',
+          'Selamanya milikmu, Uzair Khan ♥',
+          'Empat bulan berlalu, seumur hidup menanti.',
+          'Hatiku selalu merasa pulang bersamamu.',
+          'Kamu adalah anugerah termanisku, sayang.',
+        ],
+      },
+    };
+
+    let currentLang = localStorage.getItem('anniversary_lang') || 'en';
+    if (currentLang !== 'en' && currentLang !== 'id') currentLang = 'en';
+
+    /* Graceful SVG fallback if viewed before images are in the same folder */
+    function getFallbackSrc(label) {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2b1124"/><stop offset="100%" stop-color="#0e0711"/></linearGradient></defs>
+        <rect width="800" height="600" fill="url(#g)"/>
+        <text x="400" y="255" text-anchor="middle" fill="#e8a0b0" font-size="48">♥</text>
+        <text x="400" y="330" text-anchor="middle" fill="#f4d8a8" font-family="Georgia, serif" font-size="30" font-style="italic">Uzair &amp; Dwi Putri</text>
+        <text x="400" y="375" text-anchor="middle" fill="#ffffff" fill-opacity="0.55" font-family="sans-serif" font-size="16">${label}</text>
+      </svg>`;
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+
+    /* =========================================================
+       1. LIVE MILESTONE CLOCK
+       ========================================================= */
+    const clockDays = document.getElementById('clockDays');
+    const clockHours = document.getElementById('clockHours');
+    const clockMinutes = document.getElementById('clockMinutes');
+    const clockSeconds = document.getElementById('clockSeconds');
+
+    function updateMilestoneClock() {
+      const startMs = new Date(ANNIVERSARY_START).getTime();
+      const nowMs = Date.now();
+      const diff = Math.max(0, nowMs - startMs);
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      clockDays.textContent = days;
+      clockHours.textContent = String(hours).padStart(2, '0');
+      clockMinutes.textContent = String(minutes).padStart(2, '0');
+      clockSeconds.textContent = String(seconds).padStart(2, '0');
+    }
+    updateMilestoneClock();
+    setInterval(updateMilestoneClock, 1000);
+
+    /* =========================================================
+       2. INTERACTIVE CANVAS (STARDUST & DRIFTING ROSE PETALS)
+       ========================================================= */
+    const canvas = document.getElementById('romanceCanvas');
+    const ctx = canvas.getContext('2d');
+    let width = 0;
+    let height = 0;
+    const pointer = { x: -1000, y: -1000 };
+
+    function resizeCanvas() {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    window.addEventListener('mousemove', (e) => { pointer.x = e.clientX; pointer.y = e.clientY; }, { passive: true });
+    window.addEventListener('touchmove', (e) => {
+      if (e.touches && e.touches[0]) {
+        pointer.x = e.touches[0].clientX;
+        pointer.y = e.touches[0].clientY;
+      }
+    }, { passive: true });
+
+    const stardust = Array.from({ length: 60 }, () => ({
+      x: Math.random() * width,
+      y: Math.random() * height,
+      r: Math.random() * 1.8 + 0.6,
+      vy: -(Math.random() * 0.24 + 0.08),
+      vx: (Math.random() - 0.5) * 0.2,
+      alpha: Math.random() * 0.58 + 0.22,
+      twinkle: Math.random() * Math.PI * 2,
+    }));
+
+    const driftingPetals = Array.from({ length: 16 }, () => ({
+      x: Math.random() * width,
+      y: Math.random() * height,
+      rx: Math.random() * 6 + 4,
+      ry: Math.random() * 10 + 7,
+      vy: Math.random() * 0.5 + 0.26,
+      sway: Math.random() * Math.PI * 2,
+      rot: Math.random() * Math.PI * 2,
+      vrot: (Math.random() - 0.5) * 0.02,
+      alpha: Math.random() * 0.26 + 0.1,
+      color: Math.random() > 0.45 ? '#e8a0b0' : '#f7cad0',
+    }));
+
+    function animateCanvas() {
+      ctx.clearRect(0, 0, width, height);
+
+      for (const p of stardust) {
+        p.twinkle += 0.02;
+        p.y += p.vy;
+        p.x += p.vx;
+        const dx = p.x - pointer.x;
+        const dy = p.y - pointer.y;
+        const dist = Math.hypot(dx, dy);
+        if (dist < 100 && dist > 0) {
+          p.x += (dx / dist) * 0.45;
+          p.y += (dy / dist) * 0.45;
+        }
+        if (p.y < -10) { p.y = height + 10; p.x = Math.random() * width; }
+        if (p.x < -10) p.x = width + 10;
+        if (p.x > width + 10) p.x = -10;
+        const a = p.alpha * (0.65 + 0.35 * Math.sin(p.twinkle));
+        ctx.fillStyle = `rgba(244, 216, 168, ${a.toFixed(3)})`;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      for (const dp of driftingPetals) {
+        dp.sway += 0.012;
+        dp.y += dp.vy;
+        dp.x += Math.sin(dp.sway) * 0.5;
+        dp.rot += dp.vrot;
+        if (dp.y > height + 24) { dp.y = -24; dp.x = Math.random() * width; }
+        ctx.save();
+        ctx.translate(dp.x, dp.y);
+        ctx.rotate(dp.rot);
+        ctx.globalAlpha = dp.alpha;
+        ctx.fillStyle = dp.color;
+        ctx.beginPath();
+        ctx.ellipse(0, 0, dp.rx, dp.ry, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      requestAnimationFrame(animateCanvas);
+    }
+
+    /* =========================================================
+       3. HEART & PETAL BURSTS + TOUCH STARDUST TRAIL
+       ========================================================= */
+    function triggerHeartBurst(originX = window.innerWidth / 2, originY = window.innerHeight / 2, count = 26) {
+      const symbols = ['♥', '❤', '✦', '♡'];
+      const colors = ['#f4d8a8', '#e8a0b0', '#f7cad0', '#fff4e0', '#d4a373'];
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement('span');
+        el.className = 'burst-heart';
+        el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+        el.style.left = `${originX}px`;
+        el.style.top = `${originY}px`;
+        el.style.color = colors[Math.floor(Math.random() * colors.length)];
+        el.style.fontSize = `${Math.random() * 18 + 13}px`;
+        el.style.setProperty('--tx', `${(Math.random() - 0.5) * 340}px`);
+        el.style.setProperty('--ty', `${-(Math.random() * 240 + 90)}px`);
+        el.style.setProperty('--rot', `${(Math.random() - 0.5) * 90}deg`);
+        el.style.setProperty('--dur', `${(Math.random() * 1.1 + 1.35).toFixed(2)}s`);
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 2600);
+      }
+    }
+
+    function spawnFallingShower(count = 26) {
+      const icons = ['♥', '❤', '🌸', '✦', '♡'];
+      const colors = ['#f4d8a8', '#e8a0b0', '#f7cad0', '#fff4e0'];
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement('span');
+        el.className = 'falling-shower';
+        el.textContent = icons[Math.floor(Math.random() * icons.length)];
+        el.style.left = `${Math.random() * 98}vw`;
+        el.style.color = colors[Math.floor(Math.random() * colors.length)];
+        el.style.fontSize = `${Math.random() * 18 + 14}px`;
+        el.style.setProperty('--drift-x', `${(Math.random() - 0.5) * 140}px`);
+        el.style.setProperty('--fall-dur', `${(Math.random() * 2.2 + 3.1).toFixed(2)}s`);
+        el.style.animationDelay = `${(Math.random() * 0.65).toFixed(2)}s`;
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 6500);
+      }
+    }
+
+    let lastTrailTime = 0;
+    function spawnTrailDot(x, y) {
+      if (document.body.classList.contains('wallpaper-mode')) return;
+      const now = performance.now();
+      if (now - lastTrailTime < 30) return;
+      lastTrailTime = now;
+      const dot = document.createElement('span');
+      dot.className = 'trail-dot';
+      const size = Math.random() * 6 + 4;
+      dot.style.width = `${size}px`;
+      dot.style.height = `${size}px`;
+      dot.style.left = `${x}px`;
+      dot.style.top = `${y}px`;
+      const isGold = Math.random() > 0.45;
+      dot.style.background = isGold ? '#f4d8a8' : '#e8a0b0';
+      dot.style.boxShadow = isGold ? '0 0 10px rgba(244,216,168,0.9)' : '0 0 10px rgba(232,160,176,0.9)';
+      document.body.appendChild(dot);
+      setTimeout(() => dot.remove(), 800);
+    }
+
+    window.addEventListener('mousemove', (e) => spawnTrailDot(e.clientX, e.clientY), { passive: true });
+    window.addEventListener('touchmove', (e) => {
+      if (e.touches && e.touches[0]) spawnTrailDot(e.touches[0].clientX, e.touches[0].clientY);
+    }, { passive: true });
+
+    document.addEventListener('pointerdown', (e) => {
+      if (document.body.classList.contains('wallpaper-mode')) {
+        document.body.classList.remove('wallpaper-mode');
+        return;
+      }
+      if (e.target.closest('button, a, .envelope-card, .open-when-card, .memory-card')) return;
+      triggerHeartBurst(e.clientX, e.clientY, 10);
+    });
+
+    /* =========================================================
+       4. ENVELOPE ENTRANCE
+       ========================================================= */
+    const splashScreen = document.getElementById('splashScreen');
+    const openEnvelopeBtn = document.getElementById('openEnvelopeBtn');
+    const replayIntroBtn = document.getElementById('replayIntroBtn');
+
+    function openEnvelope() {
+      splashScreen.classList.add('opened');
+      triggerHeartBurst(window.innerWidth / 2, window.innerHeight / 2, 34);
+      spawnFallingShower(20);
+      if (!musicController.isPlaying) musicController.start();
+    }
+
+    openEnvelopeBtn.addEventListener('click', openEnvelope);
+    openEnvelopeBtn.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') openEnvelope();
+    });
+
+    replayIntroBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      splashScreen.classList.remove('opened');
+    });
+
+    /* =========================================================
+       5. KEN BURNS MEMORY FILM PLAYER
+       ========================================================= */
+    const reelSlidesContainer = document.getElementById('reelSlidesContainer');
+    const reelChapterTag = document.getElementById('reelChapterTag');
+    const reelCaptionTitle = document.getElementById('reelCaptionTitle');
+    const reelCaptionSub = document.getElementById('reelCaptionSub');
+    const reelProgressBar = document.getElementById('reelProgressBar');
+    const reelCounter = document.getElementById('reelCounter');
+    const playPauseBtn = document.getElementById('playPauseBtn');
+    const playPauseLabel = document.getElementById('playPauseLabel');
+    const playPauseIcon = document.getElementById('playPauseIcon');
+
+    memories.forEach((m, idx) => {
+      const slide = document.createElement('div');
+      slide.className = `reel-slide ${idx === 0 ? 'active' : ''}`;
+      const img = document.createElement('img');
+      img.src = m.src;
+      img.alt = m.title.en;
+      img.onerror = () => { img.src = getFallbackSrc(m.src); };
+      slide.appendChild(img);
+      reelSlidesContainer.appendChild(slide);
+    });
+
+    const slideElements = document.querySelectorAll('.reel-slide');
+    let currentScene = 0;
+    let isFilmPlaying = true;
+    const sceneDuration = 6500;
+    let elapsed = 0;
+    let lastTick = performance.now();
+
+    function showScene(index) {
+      currentScene = (index + memories.length) % memories.length;
+      slideElements.forEach((s, i) => {
+        s.classList.remove('active');
+        if (i === currentScene) {
+          const img = s.querySelector('img');
+          if (img) {
+            img.style.animation = 'none';
+            void img.offsetWidth;
+            img.style.animation = '';
+          }
+          s.classList.add('active');
+        }
+      });
+      const m = memories[currentScene];
+      reelChapterTag.textContent = m.tag[currentLang];
+      reelCaptionTitle.textContent = m.title[currentLang];
+      reelCaptionSub.textContent = i18n[currentLang].reelSub;
+      reelCounter.textContent = `${String(currentScene + 1).padStart(2, '0')} / ${String(memories.length).padStart(2, '0')}`;
+      elapsed = 0;
+      reelProgressBar.style.width = '0%';
+    }
+
+    function tickReel(now) {
+      const dt = now - lastTick;
+      lastTick = now;
+      if (isFilmPlaying) {
+        elapsed += dt;
+        reelProgressBar.style.width = `${Math.min((elapsed / sceneDuration) * 100, 100)}%`;
+        if (elapsed >= sceneDuration) showScene(currentScene + 1);
+      }
+      requestAnimationFrame(tickReel);
+    }
+
+    playPauseBtn.addEventListener('click', () => {
+      isFilmPlaying = !isFilmPlaying;
+      playPauseLabel.textContent = isFilmPlaying ? i18n[currentLang].pauseFilm : i18n[currentLang].playFilm;
+      playPauseIcon.innerHTML = isFilmPlaying
+        ? '<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>'
+        : '<path d="M8 5v14l11-7z"/>';
+    });
+    document.getElementById('prevSceneBtn').addEventListener('click', () => showScene(currentScene - 1));
+    document.getElementById('nextSceneBtn').addEventListener('click', () => showScene(currentScene + 1));
+
+    showScene(0);
+    requestAnimationFrame(tickReel);
+
+    /* =========================================================
+       6. GLASSMORPHISM GALLERY + LIGHTBOX
+       ========================================================= */
+    const galleryGrid = document.getElementById('galleryGrid');
+    const lightboxModal = document.getElementById('lightboxModal');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+
+    memories.forEach((m, idx) => {
+      const card = document.createElement('article');
+      card.className = 'memory-card glass-card tilt-card rounded-2xl p-3.5 pb-5 cursor-pointer border border-champagne/25';
+      card.style.transform = `rotate(${m.tilt})`;
+
+      const sheen = document.createElement('div');
+      sheen.className = 'tilt-sheen';
+      card.appendChild(sheen);
+
+      const imgWrap = document.createElement('div');
+      imgWrap.className = 'aspect-[4/5] rounded-xl overflow-hidden bg-obsidian mb-4 border border-white/10';
+
+      const img = document.createElement('img');
+      img.src = m.src;
+      img.alt = m.title.en;
+      img.className = 'w-full h-full';
+      img.onerror = () => { img.src = getFallbackSrc(m.src); };
+      imgWrap.appendChild(img);
+
+      const caption = document.createElement('p');
+      caption.className = 'gallery-caption font-serif italic text-xl text-champagne text-center px-2 leading-snug';
+      caption.dataset.memIdx = idx;
+      caption.textContent = m.title[currentLang];
+
+      card.appendChild(imgWrap);
+      card.appendChild(caption);
+
+      card.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxCaption.textContent = m.title[currentLang];
+        lightboxModal.classList.remove('hidden');
+        lightboxModal.classList.add('flex');
+      });
+
+      galleryGrid.appendChild(card);
+    });
+
+    function closeLightbox() {
+      lightboxModal.classList.add('hidden');
+      lightboxModal.classList.remove('flex');
+    }
+    document.getElementById('closeLightboxBtn').addEventListener('click', closeLightbox);
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+
+    /* =========================================================
+       7. "OPEN WHEN..." INTERACTIVE CARDS
+       ========================================================= */
+    document.querySelectorAll('.open-when-card').forEach((card) => {
+      function toggleCard() {
+        const isOpen = card.classList.toggle('open');
+        card.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        if (isOpen) {
+          const rect = card.getBoundingClientRect();
+          triggerHeartBurst(rect.left + rect.width / 2, rect.top + 30, 12);
+        }
+      }
+      card.addEventListener('click', toggleCard);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleCard();
+        }
+      });
+    });
+
+    /* =========================================================
+       8. TYPEWRITER LOVE LETTER
+       ========================================================= */
+    const typewriterEl = document.getElementById('typewriterText');
+    let letterStarted = false;
+    let typewriterTimer = null;
+
+    function startTypewriter(forceRestart = false) {
+      if (letterStarted && !forceRestart) return;
+      letterStarted = true;
+      clearTimeout(typewriterTimer);
+      typewriterEl.textContent = '';
+      typewriterEl.classList.add('typing-cursor');
+      const letterContent = i18n[currentLang].letterContent;
+      let idx = 0;
+      function typeNext() {
+        if (idx < letterContent.length) {
+          typewriterEl.textContent += letterContent.charAt(idx);
+          idx++;
+          typewriterTimer = setTimeout(typeNext, letterContent.charAt(idx - 1) === '\n' ? 160 : 24);
+        } else {
+          typewriterEl.classList.remove('typing-cursor');
+        }
+      }
+      typeNext();
+    }
+
+    document.getElementById('showerHeartsBtn').addEventListener('click', (e) => {
+      const rect = e.currentTarget.getBoundingClientRect();
+      triggerHeartBurst(rect.left + rect.width / 2, rect.top, 40);
+      spawnFallingShower(22);
+    });
+
+    /* =========================================================
+       9. SECRET WAX-SEAL FINALE
+       ========================================================= */
+    const finaleSealBtn = document.getElementById('finaleSealBtn');
+    const finalePromise = document.getElementById('finalePromise');
+
+    finaleSealBtn.addEventListener('click', () => {
+      const rect = finaleSealBtn.getBoundingClientRect();
+      finaleSealBtn.classList.add('cracked');
+      triggerHeartBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 42);
+      spawnFallingShower(24);
+      setTimeout(() => {
+        finaleSealBtn.style.display = 'none';
+        finalePromise.classList.add('revealed');
+      }, 320);
+    });
+
+    /* =========================================================
+       10. MUSIC CONTROLLER (OPTIONAL music.mp3 + WEB AUDIO FALLBACK)
+       ========================================================= */
+    const customMusic = document.getElementById('customMusic');
+    const musicToggleBtn = document.getElementById('musicToggleBtn');
+    const musicLabel = document.getElementById('musicLabel');
+
+    const synthLullaby = {
+      ctx: null,
+      master: null,
+      timer: null,
+      step: 0,
+      chords: [
+        [174.61, 220.00, 261.63, 329.63],
+        [146.83, 220.00, 261.63, 349.23],
+        [116.54, 174.61, 233.08, 293.66],
+        [130.81, 196.00, 261.63, 329.63],
+      ],
+      melody: [
+        523.25, 0, 659.25, 587.33, 523.25, 0, 440.00, 0,
+        523.25, 0, 587.33, 698.46, 659.25, 0, 523.25, 0,
+        466.16, 0, 523.25, 587.33, 440.00, 0, 392.00, 0,
+        440.00, 0, 523.25, 392.00, 349.23, 0, 0, 0,
+      ],
+      init() {
+        if (this.ctx) return;
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        this.ctx = new AudioCtx();
+        const filter = this.ctx.createBiquadFilter();
+        filter.type = 'lowpass';
+        filter.frequency.value = 1800;
+
+        const delay = this.ctx.createDelay();
+        delay.delayTime.value = 0.42;
+        const feedback = this.ctx.createGain();
+        feedback.gain.value = 0.34;
+        const delayGain = this.ctx.createGain();
+        delayGain.gain.value = 0.28;
+
+        this.master = this.ctx.createGain();
+        this.master.gain.value = 0.2;
+        this.master.connect(filter);
+        filter.connect(this.ctx.destination);
+        filter.connect(delay);
+        delay.connect(feedback);
+        feedback.connect(delay);
+        delay.connect(delayGain);
+        delayGain.connect(this.ctx.destination);
+      },
+      playTone(freq, duration, volume, type = 'triangle') {
+        if (!this.ctx || !freq) return;
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, now);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(volume, now + 0.045);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+        osc.connect(gain);
+        gain.connect(this.master);
+        osc.start(now);
+        osc.stop(now + duration + 0.05);
+      },
+      tick() {
+        const idx = this.step % this.melody.length;
+        if (idx % 8 === 0) {
+          const chordIdx = Math.floor(idx / 8) % this.chords.length;
+          this.chords[chordIdx].forEach((n, i) => {
+            setTimeout(() => {
+              if (musicController.usingSynth && musicController.isPlaying) this.playTone(n, 3.6, 0.085, 'sine');
+            }, i * 110);
+          });
+        }
+        const mNote = this.melody[idx];
+        if (mNote) {
+          this.playTone(mNote, 1.9, 0.11, 'triangle');
+          this.playTone(mNote * 2, 1.15, 0.024, 'sine');
+        }
+        this.step++;
+      },
+      start() {
+        this.init();
+        if (!this.ctx) return;
+        if (this.ctx.state === 'suspended') this.ctx.resume();
+        if (this.timer) return;
+        this.tick();
+        this.timer = setInterval(() => this.tick(), 560);
+      },
+      stop() {
+        clearInterval(this.timer);
+        this.timer = null;
+      },
+    };
+
+    const musicController = {
+      isPlaying: false,
+      usingSynth: false,
+      setUi(playing) {
+        this.isPlaying = playing;
+        musicToggleBtn.classList.toggle('playing', playing);
+        musicLabel.textContent = playing ? i18n[currentLang].playingMusic : i18n[currentLang].playMusic;
+      },
+      start() {
+        // Try optional ./music.mp3 first; gracefully fall back to built-in Web Audio lullaby
+        const playPromise = customMusic.play();
+        if (playPromise !== undefined) {
+          playPromise
+            .then(() => {
+              this.usingSynth = false;
+              synthLullaby.stop();
+              this.setUi(true);
+            })
+            .catch(() => {
+              this.usingSynth = true;
+              synthLullaby.start();
+              this.setUi(true);
+            });
+        } else {
+          this.usingSynth = true;
+          synthLullaby.start();
+          this.setUi(true);
+        }
+      },
+      stop() {
+        customMusic.pause();
+        synthLullaby.stop();
+        this.setUi(false);
+      },
+      toggle() {
+        if (this.isPlaying) this.stop();
+        else this.start();
+      },
+    };
+
+    musicToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      musicController.toggle();
+    });
+
+    /* =========================================================
+       11. "SEND A HUG" SHOWER & WALLPAPER MODE
+       ========================================================= */
+    let hugIdx = 0;
+    let toastTimer = null;
+    const loveToast = document.getElementById('loveToast');
+    const loveToastText = document.getElementById('loveToastText');
+
+    document.getElementById('sendHugBtn').addEventListener('click', (e) => {
+      e.stopPropagation();
+      spawnFallingShower(28);
+      triggerHeartBurst(window.innerWidth * 0.22, window.innerHeight * 0.82, 18);
+      const msgs = i18n[currentLang].hugMessages;
+      loveToastText.textContent = msgs[hugIdx % msgs.length];
+      hugIdx++;
+      loveToast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => loveToast.classList.remove('show'), 3200);
+    });
+
+    const wallpaperBtn = document.getElementById('wallpaperBtn');
+    const wallpaperHint = document.getElementById('wallpaperHint');
+    let hintTimer = null;
+
+    wallpaperBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      document.body.classList.add('wallpaper-mode');
+      wallpaperHint.classList.add('show-hint');
+      clearTimeout(hintTimer);
+      hintTimer = setTimeout(() => wallpaperHint.classList.remove('show-hint'), 2600);
+    });
+
+    /* =========================================================
+       12. 3D TILT SHEEN CARDS, SCROLL PROGRESS & OBSERVER
+       ========================================================= */
+    document.querySelectorAll('.tilt-card').forEach((card) => {
+      const baseTransform = card.style.transform || '';
+      function updateTilt(cx, cy) {
+        const rect = card.getBoundingClientRect();
+        const px = (cx - rect.left) / rect.width;
+        const py = (cy - rect.top) / rect.height;
+        card.style.setProperty('--sheen-x', `${px * 100}%`);
+        card.style.setProperty('--sheen-y', `${py * 100}%`);
+        card.style.transform = `perspective(900px) rotateX(${((0.5 - py) * 12).toFixed(2)}deg) rotateY(${((px - 0.5) * 12).toFixed(2)}deg) scale(1.02)`;
+      }
+      function resetTilt() {
+        card.classList.remove('touch-active');
+        card.style.transform = baseTransform;
+      }
+      card.addEventListener('pointermove', (e) => updateTilt(e.clientX, e.clientY));
+      card.addEventListener('pointerenter', () => card.classList.add('touch-active'));
+      card.addEventListener('pointerleave', resetTilt);
+      card.addEventListener('touchend', resetTilt, { passive: true });
+    });
+
+    const scrollProgress = document.getElementById('scrollProgress');
+    window.addEventListener('scroll', () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      scrollProgress.style.width = `${docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0}%`;
+    }, { passive: true });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          if (entry.target.id === 'love-letter') startTypewriter();
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    /* =========================================================
+       13. INSTANT LANGUAGE SWITCHER (EN / ID + localStorage)
+       ========================================================= */
+    const langEnBtn = document.getElementById('langEnBtn');
+    const langIdBtn = document.getElementById('langIdBtn');
+
+    function applyLanguage(lang, restartLetter = false) {
+      currentLang = lang === 'id' ? 'id' : 'en';
+      localStorage.setItem('anniversary_lang', currentLang);
+      document.documentElement.lang = currentLang;
+
+      langEnBtn.classList.toggle('active', currentLang === 'en');
+      langIdBtn.classList.toggle('active', currentLang === 'id');
+
+      const dict = i18n[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.dataset.i18n;
+        if (dict[key] !== undefined) el.textContent = dict[key];
+      });
+
+      // Update Memory Film captions & Play/Pause label
+      const activeMem = memories[currentScene];
+      if (activeMem) {
+        reelChapterTag.textContent = activeMem.tag[currentLang];
+        reelCaptionTitle.textContent = activeMem.title[currentLang];
+        reelCaptionSub.textContent = dict.reelSub;
+      }
+      playPauseLabel.textContent = isFilmPlaying ? dict.pauseFilm : dict.playFilm;
+
+      // Update Gallery captions
+      document.querySelectorAll('.gallery-caption').forEach((el) => {
+        const idx = Number(el.dataset.memIdx);
+        if (memories[idx]) el.textContent = memories[idx].title[currentLang];
+      });
+
+      // Update Music Pill label
+      musicLabel.textContent = musicController.isPlaying ? dict.playingMusic : dict.playMusic;
+
+      // Restart typewriter cleanly in the new language if already visible/started
+      if (restartLetter && letterStarted) {
+        startTypewriter(true);
+      }
+    }
+
+    langEnBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (currentLang !== 'en') applyLanguage('en', true);
+    });
+    langIdBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (currentLang !== 'id') applyLanguage('id', true);
+    });
+
+    // Apply saved preference on load
+    applyLanguage(currentLang, false);
+
+    window.onload = function () {
+      animateCanvas();
+    };
+  </script>
+</body>
+</html>
